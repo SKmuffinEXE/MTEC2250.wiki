@@ -1,1 +1,3 @@
-Welcome to the MTEC2250 wiki!  The home of the muffin army!
+Welcome to the MTEC2250 wiki! 
+
+More info coming soon.
