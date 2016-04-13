@@ -4,11 +4,11 @@ Components:
 
 Arduino Nano
 
-LED/LCD Screen <br>
-Alcohol Gas Sensor<br>
-Switch<br>
-Button<br>
-Servo Motor
+* LED/LCD Screen 
+* Alcohol Gas Sensor
+* Switch
+* Button
+* Servo Motor
 
 The way my mechanism will work is you flip a switch and it’ll turn on the mechanism which will lock the magnets in place from opening bottle.  There will be a boolean waiting for the breath sensor to wait for it to be used, where it’ll unlock the device.  However, if the sensor gets an input higher than a number, it’ll keep the device locked.
 
