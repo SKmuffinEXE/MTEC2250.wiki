@@ -8,6 +8,8 @@ Welcome to the MTEC2250 wiki!
 
 [Presentation](https://docs.google.com/presentation/d/18GNqTdyZ_NNVjPYrnGNrc7jjqVMw8AlJjTXRm4oZiDM/edit#slide=id.p)
 
+[Prototypes](https://github.com/SKmuffinEXE/MTEC2250/wiki/Prototypes)
+
 [Tutorial](https://github.com/SKmuffinEXE/MTEC2250/wiki/Tutorial)
 
 [Week 5 - 8](https://github.com/SKmuffinEXE/MTEC2250/wiki/Weeks-5-to-8)
