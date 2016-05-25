@@ -22,6 +22,10 @@ Thursday(4/28)
 
 Finally got my breakout board that I needed for the MQ-3 sensor.  I was able to succeed in getting proper readings this time.  It was vastly easier with the breakout board.  No idea where my 100K ohm potentiometer is though.  Going to use that to test out the MQ-3 sensor more for the breathalyzer project.
 
+Problems
+
+There are quite a few problems for this unit.  THe MQ-3 sensor first off, needs about 5 hours to heat up.  Apparently this is the average time for it to heat up.  This would mean I’d have to show up incredibly early for it to be functional.  The next problem is that I’m using my cousins 5-volt power source.  I’m not sure how long I can borrow it though but hopefully it’ll be til after the class.  The last problem is that for the sensor to even sense the breath, it has have a continuous amount of breath.  I can’t just breathe into it a little, I have to breathe into it a lot.  For it to properly get a reading, I either have to have a lot of alcohol in my system, or I need to breathe into it for about 15 seconds.  Although it's not that much time, I had to take another breath before the sensor actually activated.  Maybe something higher concentrated in alcohol like Vodka might get the sensor to activate sooner.
+
 Code I used:
 
 >    const int analogPin = 0;    // the pin that the potentiometer is attached to
