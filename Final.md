@@ -19,40 +19,68 @@ Also wasn't able to get a bread board small enough, so the servo motor is going 
 Code:
 
 `
-        #include <Servo.h>
+                    #include <Servo.h>
 
-    Servo myservo;  // create servo object to control a servo 
-                    // a maximum of eight servo objects can be created 
+            Servo myservo;  // create servo object to control a servo 
+                             // a maximum of eight servo objects can be created 
 
-    int pos = 0;    // variable to store the servo position 
-    int button = 2;  // The button will be on Pin 7 
+            int pos = 0; 
+            const int ledPin = 13;
+            const int switchPin = 7;
+            int switchRead = 0;
+            boolean drunk = false;
+            int counter = 0;
 
-    void setup() 
-    { 
-    myservo.attach(9);  // attaches the servo on pin 9 to the servo object
-    pinMode(pos, OUTPUT);
-    pinMode(button, INPUT); 
-    digitalWrite (button, LOW);
-    } 
+            void setup() {
+            // put your setup code here, to run once:
+               myservo.attach(9);  // attaches the servo on pin 9 to the servo object
+               pinMode(pos, OUTPUT);
+               pinMode(ledPin, OUTPUT);
+               pinMode(switchPin, INPUT);
+               Serial.begin(9600);                    //Serial read will begin at 9600 BAUD
+            }
 
-    void loop() 
-    { 
-  
-    if (digitalRead(button) == LOW)
-    
-        for(pos = 0; pos < 90; pos += 90)  // goes from 0 degrees to 90 degrees 
-          {                                  // in steps of  degree 
-            myservo.write(pos);              // tell servo to go to position in variable 'pos' 
-           } 
-    if (digitalRead(button) == HIGH) 
-      
-        for(pos = 90; pos>=90; pos-=90)     // goes from 90 degrees to 0 degrees 
-          {                                
-             myservo.write(pos);              // tell servo to go to position in variable 'pos' 
-             delay(50);                             // waits 50ms for the servo to reach the position 
-          }
-  
-    }
+            void loop() {
+            //put your main code here, to run repeatedly:
+            //digitalWrite(ledPin, HIGH);            //Begin with the LED ON automatically
+            switchRead = digitalRead(switchPin);
+
+            //Serial.println(switchRead);           //This prints on the results Serial Monitor
+
+            if (switchRead == 1) {
+               drunk = true;
+            }
+
+            if (switchRead == 0 && drunk == true) {
+               drunk = false;
+               counter++;
+               Serial.println(counter);
+            }
+
+            if (counter == 1) {
+               digitalWrite(ledPin, HIGH);
+               for(pos = 90; pos>=90; pos-=90)     // goes from 90 degrees to 0 degrees 
+                    {                                
+                      myservo.write(pos);              // tell servo to go to position in variable 'pos' 
+                      delay(50);                             // waits 50ms for the servo to reach the position 
+                    }
+            } else if (counter == 2) {
+               digitalWrite(ledPin, LOW);
+                 for(pos = 0; pos < 90; pos += 90)  // goes from 0 degrees to 90 degrees 
+                  {                                  // in steps of  degree 
+                    myservo.write(pos);              // tell servo to go to position in variable 'pos' 
+                          // waits 1s for the servo to reach the position 
+                  } 
+            } else {
+               counter = 1;
+               digitalWrite(ledPin, HIGH);
+                for(pos = 90; pos>=90; pos-=90)     // goes from 90 degrees to 0 degrees 
+                    {                                
+                      myservo.write(pos);              // tell servo to go to position in variable 'pos' 
+                      delay(50);                             // waits 50ms for the servo to reach the position 
+                    }
+               }
+            }
 `
 
 Product
