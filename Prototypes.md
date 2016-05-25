@@ -3,6 +3,7 @@
 ![](https://github.com/SKmuffinEXE/MTEC2250/blob/master/20160222_172538.jpg?raw=true)
 ![](https://github.com/SKmuffinEXE/MTEC2250/blob/master/20160222_171805.jpg?raw=true)
 ![](https://github.com/SKmuffinEXE/MTEC2250/blob/master/20160222_170649.jpg?raw=true)
+![3D Model](https://github.com/SKmuffinEXE/MTEC2250/blob/master/Screen%20Shot%202016-04-13%20at%204.33.49%20PM.png?raw=true)
 
 Supplies Needed:
 
