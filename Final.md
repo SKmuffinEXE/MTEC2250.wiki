@@ -19,7 +19,7 @@ Also wasn't able to get a bread board small enough, so the servo motor is going 
 Code:
 
 `
-                    #include <Servo.h>
+            #include <Servo.h>
 
             Servo myservo;  // create servo object to control a servo 
                              // a maximum of eight servo objects can be created 
@@ -59,28 +59,29 @@ Code:
 
             if (counter == 1) {
                digitalWrite(ledPin, HIGH);
-               for(pos = 90; pos>=90; pos-=90)     // goes from 90 degrees to 0 degrees 
-                    {                                
-                      myservo.write(pos);              // tell servo to go to position in variable 'pos' 
-                      delay(50);                             // waits 50ms for the servo to reach the position 
-                    }
-            } else if (counter == 2) {
-               digitalWrite(ledPin, LOW);
-                 for(pos = 0; pos < 90; pos += 90)  // goes from 0 degrees to 90 degrees 
+               for(pos = 0; pos < 90; pos += 90)  // goes from 0 degrees to 90 degrees 
                   {                                  // in steps of  degree 
                     myservo.write(pos);              // tell servo to go to position in variable 'pos' 
                           // waits 1s for the servo to reach the position 
                   } 
-            } else {
-               counter = 1;
-               digitalWrite(ledPin, HIGH);
+            } else if (counter == 2) {
+               digitalWrite(ledPin, LOW);
                 for(pos = 90; pos>=90; pos-=90)     // goes from 90 degrees to 0 degrees 
                     {                                
                       myservo.write(pos);              // tell servo to go to position in variable 'pos' 
                       delay(50);                             // waits 50ms for the servo to reach the position 
-                    }
-               }
-            }
+                    }               
+            } else {
+               counter = 1;
+               digitalWrite(ledPin, HIGH);
+               for(pos = 0; pos < 90; pos += 90)  // goes from 0 degrees to 90 degrees 
+                  {                                  // in steps of  degree 
+                    myservo.write(pos);              // tell servo to go to position in variable 'pos' 
+                          // waits 1s for the servo to reach the position 
+                  } 
+
+               }//END IF-ELSE
+            }//END CODE
 `
 
 Product
