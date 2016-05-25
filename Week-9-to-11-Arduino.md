@@ -6,7 +6,7 @@
 
 
 
->    const int ledPin = 13;
+>           const int ledPin = 13;
             const int switchPin = 2;
             int switchRead = 0;
 
