@@ -15,7 +15,7 @@ After talking with Zeven, I'm simply going to be using a button instead.
 Code:
 
 `
-    #include <Servo.h>
+        #include <Servo.h>
 
     Servo myservo;  // create servo object to control a servo 
                     // a maximum of eight servo objects can be created 
