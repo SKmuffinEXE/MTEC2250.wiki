@@ -12,6 +12,10 @@ I ended up having to re-solder a wire.  The pins are held by a small plastic, an
 
 After talking with Zeven, I'm simply going to be using a button instead.
 
+Also wasn't able to get a bread board small enough, so the servo motor is going to be the only thing attached to the Case I printed.
+
+
+
 Code:
 
 `
@@ -50,3 +54,11 @@ Code:
   
     }
 `
+
+Product
+
+![](https://github.com/SKmuffinEXE/MTEC2250/blob/master/13281908_10208508188798117_33853574_n.jpg?raw=true)
+
+![](https://github.com/SKmuffinEXE/MTEC2250/blob/master/13275759_10208508234399257_1200027111_n.jpg?raw=true)
+
+![](https://github.com/SKmuffinEXE/MTEC2250/blob/master/13288882_10208508233039223_833611596_n.jpg?raw=true)
