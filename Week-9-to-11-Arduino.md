@@ -6,12 +6,9 @@
 
 
 
->  const int ledPin = 13;
-            const int ledPin2 = 12;
+>    const int ledPin = 13;
             const int switchPin = 2;
             int switchRead = 0;
-            boolean pressing = false;
-            int counter = 0;
 
             void setup() {
             // put your setup code here, to run once:
@@ -21,33 +18,19 @@
             }
 
             void loop() {
-            //put your main code here, to run repeatedly:
+            // put your main code here, to run repeatedly:
             //digitalWrite(ledPin, HIGH);            //Begin with the LED ON automatically
-            switchRead = digitalRead(switchPin);
+               switchRead = digitalRead(switchPin);  
+               Serial.println(switchRead);           //This prints on the results Serial Monitor
 
-            //Serial.println(switchRead);           //This prints on the results Serial Monitor
+               if (switchRead == 1) {
+               digitalWrite(ledPin, HIGH);           //LED will turn ON when button is pushed down
 
-            if (switchRead == 1) {
-               pressing = true;
-            }
+               }//END 1st IF
+               if (switchRead == 0) {
+               digitalWrite(ledPin, LOW);           //LED will turn OFF when button is released
 
-            if (switchRead == 0 && pressing == true) {
-               pressing = false;
-               counter++;
-               Serial.println(counter);
-            }
-
-            if (counter == 1) {
-               digitalWrite(ledPin, HIGH);
-               digitalWrite(ledPin2, LOW);
-            } else if (counter == 2) {
-               digitalWrite(ledPin, LOW);
-               digitalWrite(ledPin2, HIGH);
-            } else {
-               counter = 0;
-               digitalWrite(ledPin, LOW);
-               digitalWrite(ledPin2, LOW);
-               }//END IF-ELSE
-            }//END CODE
+               }//END 2nd IF
+             }//END CODE
 
 ![Result](https://github.com/SKmuffinEXE/MTEC2250/blob/master/13274959_10208507766547561_552531316_o.jpg?raw=true)
