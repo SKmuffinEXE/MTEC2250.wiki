@@ -24,7 +24,7 @@ Finally got my breakout board that I needed for the MQ-3 sensor.  I was able to 
 
 Code I used:
 
-`const int analogPin = 0;    // the pin that the potentiometer is attached to
+>    const int analogPin = 0;    // the pin that the potentiometer is attached to
 const int ledCount = 10;    // the number of LEDs in the bar graph
 
 int ledPins[] = {
@@ -54,4 +54,3 @@ void loop() {
     else {
       digitalWrite(ledPins[thisLed], LOW);
     }  }}
-`
