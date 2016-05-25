@@ -49,3 +49,5 @@
                digitalWrite(ledPin2, LOW);
                }//END IF-ELSE
             }//END CODE
+
+![Result](https://github.com/SKmuffinEXE/MTEC2250/blob/master/13274959_10208507766547561_552531316_o.jpg?raw=true)
