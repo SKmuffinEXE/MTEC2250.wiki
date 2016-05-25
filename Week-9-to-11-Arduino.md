@@ -5,8 +5,7 @@
 ![arduino result 2](https://github.com/SKmuffinEXE/MTEC2250/blob/master/12970562_10208134920626646_2042284390_o.jpg?raw=true)
 
 
-
->           const int ledPin = 13;
+            const int ledPin = 13;
             const int switchPin = 2;
             int switchRead = 0;
 
