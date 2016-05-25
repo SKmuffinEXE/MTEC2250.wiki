@@ -54,5 +54,4 @@ void loop() {
     else {
       digitalWrite(ledPins[thisLed], LOW);
     }  }}
-
 `
