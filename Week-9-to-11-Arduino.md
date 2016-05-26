@@ -1,3 +1,6 @@
+![](https://github.com/SKmuffinEXE/MTEC2250/blob/master/13285645_10208513967902591_1558033429_n.jpg?raw=true)
+
+
 ![Code](https://github.com/SKmuffinEXE/MTEC2250/blob/master/12939207_10208134920306638_104130624_n.jpg?raw=true)
 
 ![arduino Result 1](https://github.com/SKmuffinEXE/MTEC2250/blob/master/12959312_10208134920786650_476860512_o.jpg?raw=true)
