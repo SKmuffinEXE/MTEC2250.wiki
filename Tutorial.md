@@ -57,3 +57,6 @@ Code I used:
         else {
           digitalWrite(ledPins[thisLed], LOW);
         }  }}
+
+
+![](https://github.com/SKmuffinEXE/MTEC2250/blob/master/F5RE2HEH1ZG8OIM.LARGE.jpg?raw=true)
