@@ -60,3 +60,5 @@ Code I used:
 
 
 ![](https://github.com/SKmuffinEXE/MTEC2250/blob/master/F5RE2HEH1ZG8OIM.LARGE.jpg?raw=true)
+
+The way this works is pretty simple.  First you power it up via an external power supply.  It takes 5 hours to heat up, but once its heated up, it'll work until you power it off.  Then just breathe into the sensor for it to detect your alcohol levels.  It takes 15 seconds or so of breathing into it before it fully picks up on the signal, though it may be faster if you use a drink with higher concentrated levels of alcohol then regular beer.  Please note that soldering is required.  Also please be aware that when soldering to the sensor, be extremely careful as the plastic surrounding the pins are VERY fragile and easy to burn.
